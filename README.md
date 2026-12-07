@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Adapted is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://adapted.app
+Adapted builds personalized prehab and mobility programs for athletes. The platform creates customized injury‑prevention and recovery plans based on sport, injury history, and training goals, leveraging data‑driven insights to improve performance and reduce downtime. It offers a suite of APIs for program creation, progress tracking, and analytics, enabling integration with health apps and wearables.
+
+**Areas:** Company · Health · Fitness · Mobility · Prehab
+
+## Adapted on APIs.io
+
+Everything profiled for Adapted is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adapted/](https://apis.io/providers/adapted/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Adapted Adapted API](https://apis.io/apis/adapted/adapted-adapted-api-api/) — The Adapted API API from Adapted, for adapted api.
+- [Adapted Chat API](https://apis.io/apis/adapted/adapted-chat-api/) — The Chat API from Adapted, for chat.
+- [Adapted Concierge API](https://apis.io/apis/adapted/adapted-concierge-api/) — The Concierge API from Adapted, for concierge.
+- [Adapted Exercises API](https://apis.io/apis/adapted/adapted-exercises-api/) — The exercises API from Adapted, for exercises.
+- [Adapted Health API](https://apis.io/apis/adapted/adapted-health-api/) — The Health API from Adapted, for health.
+- [Adapted Integrations API](https://apis.io/apis/adapted/adapted-integrations-api/) — The Integrations API from Adapted, for integrations.
+- [Adapted Jobs API](https://apis.io/apis/adapted/adapted-jobs-api/) — The Jobs API from Adapted, for jobs.
+- [Adapted Profiles API](https://apis.io/apis/adapted/adapted-profiles-api/) — The Profiles API from Adapted, for profiles.
+- [Adapted Programs API](https://apis.io/apis/adapted/adapted-programs-api/) — The Programs API from Adapted, for programs.
+- [Adapted Sessions API](https://apis.io/apis/adapted/adapted-sessions-api/) — The Sessions API from Adapted, for sessions.
+- [Adapted Webhooks API](https://apis.io/apis/adapted/adapted-webhooks-api/) — The Webhooks API from Adapted, for webhooks.
+- [Adapted Check Ins API](https://apis.io/apis/adapted/adapted-check-ins-api/) — The Check Ins API from Adapted, for check ins.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Adapted Agentic Access](https://apis.io/agentic-access/adapted/adapted-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ProfileResponse](https://apis.io/schemas/adapted/adapted-profile-response/)
+- [ProfileUpdate](https://apis.io/schemas/adapted/adapted-profile-update/)
+- [ProgramPlan](https://apis.io/schemas/adapted/adapted-program-plan/)
+- [ProgramResponse](https://apis.io/schemas/adapted/adapted-program-response/)
+- [ProgramUpdate](https://apis.io/schemas/adapted/adapted-program-update/)
+- [SessionResponse](https://apis.io/schemas/adapted/adapted-session-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Adapted Context](https://apis.io/jsonld/adapted/adapted-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Adapted API Rules](https://apis.io/rules/adapted/adapted-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Adapted Domain Security](https://apis.io/security/adapted/adapted-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://adapted.app)
+- [Blog](https://adapted.app/blog)
+
+## API Evangelist rating
+
+**Kin Score 30.2** — thin · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 58.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 28.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 3.9** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adapted/](https://apis.io/providers/adapted/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Adapted: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/adapted/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
